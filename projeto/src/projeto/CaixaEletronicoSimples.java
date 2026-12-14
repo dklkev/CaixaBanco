@@ -7,8 +7,8 @@ public class CaixaEletronicoSimples {
 		
 		
 		  //dados
-		 String nomeCorreto="dimas";
-		  String senhaCorreta="123";
+		 String nomeCorreto="ana carolina";
+		  String senhaCorreta="124";
 		   double saldo=1000.0;
 		    boolean logado= false;
 		       System.out.println(" \tbem-vindo! ");
