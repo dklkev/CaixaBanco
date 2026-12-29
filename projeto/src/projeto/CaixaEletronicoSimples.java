@@ -5,7 +5,8 @@ public class CaixaEletronicoSimples {
 
 	public static void main(String[] args) {
 		JOptionPane jp=new JOptionPane();
-		Scanner sc=new Scanner(System.in);
+		Scanner sc=new Scanner(System.in); 
+		
 		
 		PessoaFisica conta=new PessoaFisica();
 		  //dados
