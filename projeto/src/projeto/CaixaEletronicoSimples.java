@@ -1,51 +1,55 @@
 package projeto;
   import java.util.*;
-public class CaixaEletronicoSimples {
+  import javax.swing.JOptionPane;
+public class CaixaEletronicoSimples { 
 
 	public static void main(String[] args) {
-		Scanner sc=new Scanner(System.in);
+		JOptionPane jp=new JOptionPane();
+		Scanner sc=new Scanner(System.in); 
 		
 		
+		PessoaFisica conta=new PessoaFisica();
 		  //dados
-		 String nomeCorreto="dimas";
-		  String senhaCorreta="123";
-		   double saldo=1000.0;
+		     
+		 String nomeCorreto="dm";
+		 String senhaCorreta="123";
+		 double saldo=1000.0;
+		     
 		    boolean logado= false;
-		       System.out.println(" \tbem-vindo! ");
-		        System.out.println("  Digite seu nome e senha");
-		        
-		    //login
+		    
+		   //login
+		     String texto="        bem vindo!"+ "\nEm forme nome e senha";
+		    JOptionPane.showMessageDialog(jp, texto);
 		     for(int tentativa=1; tentativa<=3; tentativa++) { 
-		    	 System.out.println(" nome");
-		    	 String nome=sc.nextLine();
-		    	 System.out.println(" senha");
-		    	 String senha=sc.nextLine();
+		    	 String nome=jp.showInputDialog(" Nome");
+		    	 String senha=jp.showInputDialog(" Senha");
 		    	  if(nome.equals(nomeCorreto)&&senha.equals(senhaCorreta)) {
 		    		  logado = true;
 		    		   break;
-		    	  }System.out.println("senha incorreta| tentativas "+(3-tentativa));
+		    		  
+		    	  }String test= "senha incorreta| tentativas "+ tentativa;
+		    	   JOptionPane.showMessageDialog(jp, test);
 		     }
 		     
 		     if(!logado) { 
-		    	 System.out.println("conta bloqueada");
+		    	String erro="Erro";
+		    	 JOptionPane.showMessageDialog(jp, erro);
 		    	
 		    	 return; 
 		    	 
 		     }
 		     //banco 
-		      System.out.println("      bem-vindo para");
-		      System.out.println("      _____________");
-		        System.out.println(" Doutrend conta bancaria");
+		     String face="    ================"+" \n     bem-vindo para"+"  \n   ================"+" \nDoutrend conta bancaria";
+		       JOptionPane.showMessageDialog(jp,face);
 		        ArrayList<String> extrato=new ArrayList<String>();
 		         
 		         int opcao; 
 		        
 		     do{
 		    	  System.out.println("Oque deseja!");
-		          System.out.println("1-ver saldo \n2-deposita \n3-sacar;\n4-extrato \n0-sair");
-		    	 
-		    	 
-		    	 opcao=sc.nextInt();
+		          String text="1-ver saldo \n2-deposita \n3-sacar;\n4-extrato \n0-sair";
+		    	 JOptionPane.showInputDialog(text);
+		    	opcao=sc.nextInt();
 		    switch(opcao) {
 		    	case 1:
 		    		//aria de saldo
